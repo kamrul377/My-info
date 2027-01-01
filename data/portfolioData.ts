@@ -383,12 +383,21 @@ export const liveProjectsData: LiveProject[] = [
         title: "FnF Online Ops - ISP Bill Management",
         description: "Internal ISP bill management system for Support bill creation, Manager approvals, Accounts reconciliation, and Admin governance.",
         tags: ["Next.js", "TypeScript", "Tailwind CSS", "MySQL", "Aiven Cloud"],
-        image: "./isp-bill.png",
+        image: "./bills-dashboard.png",
         liveUrl: "https://fnf-travelpay.vercel.app",
         githubUrl: "https://github.com/kamrul377/bill-apps"
     },
     {
         id: 3,
+        title: "CTG Strangers - Anonymous Chat with AddaX",
+        description: "Getting started is simple. Open AddaX, start a conversation, and get paired with a random person. Enjoy anonymous messaging and move to another conversation whenever you want.",
+        tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+        image: "./chats.png",
+        liveUrl: "https://ctgstrangers.vercel.app/",
+        githubUrl: "https://github.com/kamrul377/chat-apps"
+    },
+    {
+        id: 4,
         title: "Network Monitor Dashboard",
         description: "Live CPU scheduling, packet tracer analytics, and server log monitoring platform with responsive design.",
         tags: ["React", "Docker", "Ansible", "FastAPI"],
